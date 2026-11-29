@@ -12,6 +12,5 @@ Aplicación de consola desarrollada en **Java** que gestiona el catálogo biblio
 ```text
 ├── Main.java                    # Código fuente completo con todas las clases y menú interactivo
 ├── Diagrama_UML_Final.png       # Captura en alta calidad del diagrama de clases
-├── Diagrama_Fase3.drawio        # Archivo editable del diagrama UML
-├── Documento_Final_APA.pdf      # Informe técnico completo bajo normas APA 7.ª edición
+├── Documento_Final.pdf          # Informe técnico completo bajo normas APA 7.ª edición
 └── README.md                    # Documentación y guía de ejecución
